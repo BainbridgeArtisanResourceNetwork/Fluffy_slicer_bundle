@@ -7,7 +7,7 @@ The file has system presets for the printer (Fluffy), commononly used print prof
 
 Installation instructions:
 
-1. Download the config bundle zip file from the "Releases" section of this repo.
+1. Download the config bundle zip file from the list above.
 2. Start PrusaSlicer on your computer.
 3. In the "Printer" dropdown menu on the main screen, select "Add/Remove Printers", then "Add/Remove Presets". This will start the slicer Configuration Wizard.
 4. On the left side of the wizards window, click on "Configuration Sources".
