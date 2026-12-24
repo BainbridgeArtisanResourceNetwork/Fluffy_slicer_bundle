@@ -12,14 +12,13 @@ Installation instructions:
 3. In the "Printer" dropdown menu on the main screen, select "Add/Remove Printers", then "Add/Remove Presets". This will start the slicer Configuration Wizard.
 4. On the left side of the wizards window, click on "Configuration Sources".
      A. In this window, uncheck the box next to "Other FFF" if it is checked.
-     B. Click the "Load" button in the Local Sources section, and navigate to the zip file you downloaded. A Name, Description and source file should be listed and a gree checkmark.
-5. Click Next and Prusa printers will be shown. Click Next again to get to the "Other FFF" page.
-6. Check the box next to "BARN TechLab". The Click Next.
-7. You should see available printer presets and a picture of Fluffy. If the box next to 0.4mm nozzle is not checked, check it.
-8. Click Next. This is teh custom printer Setup page. Nothing to do here. Click Next again.
-9. This is the Filament profiles section.
+     B. Click the "Load" button in the Local Sources section, and navigate to the zip file you downloaded. A Name, Description and source file should be listed and a green check mark, and the box to the left of it should be checked.
+5. Click Next and the "BARN TechLab" page. 
+6. You should see available printer presets and a picture of Fluffy. If the box next to 0.4mm nozzle is not checked, check it.
+7. Click Next. This is the custom printer Setup page. Nothing to do here. Click Next again.
+8. This is the Filament profiles section.
      A. Select TechLab Fluffy from the Printer column.
-     B. Select (All) from the Tyep and Vendor columns, and the All button under the Profile column (or pick the filament profiles you want).
+     B. Select (All) from the Type and Vendor columns, and the All button under the Profile column (or pick the filament profiles you want).
 10. Click the Finish Button.
 
 The Fluffy presets have been installed.  Select "TechLab Fluffy" from the "Printer:" drop down list in the "system Presets" section. This loads the Fluffy Print Settings, Filament, and Printer profiles. You should see the Fluffy build plate in the plater display. 
